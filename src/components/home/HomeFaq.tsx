@@ -18,11 +18,11 @@ export const HOME_FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Where are my PDFs processed?",
-    a: "Directly in your browser. The PDF is read into your computer's memory, the tool runs locally, and the result is written back to a file you download. The file never travels to a server we control, which is why contracts and ID scans are safe to use here.",
+    a: "Core tools process PDFs directly in your browser. A small number of server-assisted conversions, such as OCR and complex Office formats, use an isolated worker; see our Privacy Policy before using those tools with sensitive files.",
   },
   {
     q: "Are my files stored or kept anywhere?",
-    a: "No. We don't have a database of uploaded PDFs because we don't receive your PDFs in the first place. Nothing is logged, indexed, cached, or shared. When you close the tab, everything is gone from our side.",
+    a: "Core tools do not upload your files. For server-assisted conversions, temporary processing follows the retention policy in our Privacy Policy; we do not maintain a database of uploaded documents.",
   },
   {
     q: "How do I compress a PDF on silentPDF?",
@@ -54,11 +54,11 @@ export const HOME_FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Is it safe to upload confidential documents?",
-    a: "Yes, because confidential documents don't actually leave your browser. Contracts, payslips, IDs, bank statements — they're all processed in local memory and never sent to a server. That's the main reason we built the site this way.",
+    a: "Core tools process files locally, which is appropriate for sensitive documents. Check the Privacy Policy before using a server-assisted conversion, because its processing model is different.",
   },
   {
     q: "Why use silentPDF instead of Adobe or Smallpdf?",
-    a: "Three reasons people mention most: no daily limit (you can use it as much as you need), no watermark on free output, and no upload to a server (so the file stays private). The tradeoff is that we don't try to be a full editor — we're focused on the common tasks, done quickly.",
+    a: "Three reasons people mention most: no daily limit, no watermark on free output, and browser-based processing for core tools. The tradeoff is that we focus on common tasks rather than being a full desktop editor.",
   },
   {
     q: "Does silentPDF support OCR for scanned PDFs?",

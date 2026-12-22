@@ -1,6 +1,6 @@
 # silentPDF AI
 
-> Fast, private PDF tools that run in your browser. Merge, split, compress, convert, rotate, sign, watermark, and protect PDFs without uploads.
+> Fast, private PDF tools. Core tools run in your browser; a small number of conversions are server-assisted. See the Privacy Policy for the processing model.
 
 ## Pages
 - [Home](https://silentpdfai.pages.dev/): All PDF tools, browser-based.
@@ -9,19 +9,22 @@
 - [Privacy](https://silentpdfai.pages.dev/privacy)
 
 ## Tools
-- [Merge PDF](https://silentpdfai.pages.dev/tools/merge-pdf)
-- [Split PDF](https://silentpdfai.pages.dev/tools/split-pdf)
-- [Compress PDF](https://silentpdfai.pages.dev/tools/compress-pdf)
-- [PDF to Word](https://silentpdfai.pages.dev/tools/pdf-to-word)
-- [Word to PDF](https://silentpdfai.pages.dev/tools/word-to-pdf)
-- [Rotate PDF](https://silentpdfai.pages.dev/tools/rotate-pdf)
-- [Remove Pages](https://silentpdfai.pages.dev/tools/remove-pages)
-- [Protect PDF](https://silentpdfai.pages.dev/tools/protect-pdf)
-- [Edit PDF](https://silentpdfai.pages.dev/tools/edit-pdf)
-- [E-Sign PDF](https://silentpdfai.pages.dev/tools/esign-pdf)
-- [Watermark PDF](https://silentpdfai.pages.dev/tools/watermark-pdf)
-- [Photo to PDF](https://silentpdfai.pages.dev/tools/photo-to-pdf)
-- [Reorder PDF](https://silentpdfai.pages.dev/tools/reorder-pdf)
+- [Merge PDF](https://silentpdfai.pages.dev/merge-pdf)
+- [Split PDF](https://silentpdfai.pages.dev/split-pdf)
+- [Compress PDF](https://silentpdfai.pages.dev/compress-pdf)
+- [PDF to Word](https://silentpdfai.pages.dev/pdf-to-word)
+- [Word to PDF](https://silentpdfai.pages.dev/word-to-pdf)
+- [Rotate PDF](https://silentpdfai.pages.dev/rotate-pdf)
+- [Remove Pages](https://silentpdfai.pages.dev/remove-pages)
+- [Protect PDF](https://silentpdfai.pages.dev/protect-pdf)
+- [Edit PDF](https://silentpdfai.pages.dev/edit-pdf)
+- [E-Sign PDF](https://silentpdfai.pages.dev/esign-pdf)
+- [Watermark PDF](https://silentpdfai.pages.dev/watermark-pdf)
+- [Photo to PDF](https://silentpdfai.pages.dev/photo-to-pdf)
+- [Reorder PDF](https://silentpdfai.pages.dev/reorder-pdf)
+- [Export & Rename](https://silentpdfai.pages.dev/export-pdf)
+- [Add Pages](https://silentpdfai.pages.dev/addpages-pdf)
+- [Remove Watermark](https://silentpdfai.pages.dev/removewatermark-pdf)
 
 ## Task-specific landing pages
 - [Compress PDF for email](https://silentpdfai.pages.dev/compress-pdf-for-email)

@@ -18,7 +18,7 @@ const STATIC_META: Record<string, RouteMeta> = {
   "/": {
     title: "Free PDF Tools — Merge, Split, Compress, Sign | SilentPDF",
     description:
-      "Merge, split, compress, convert, edit and sign PDFs right in your browser. Private, fast, free — no uploads and no signup.",
+      "Free private PDF tools to merge, split, compress, convert, edit and sign files. No signup or watermarks; core tools run in your browser.",
     jsonLd: [
       {
         "@context": "https://schema.org",
@@ -35,7 +35,7 @@ const STATIC_META: Record<string, RouteMeta> = {
         "@type": "WebSite",
         name: SITE_NAME,
         url: SITE_URL,
-        description: "Free online browser-based PDF tools with zero file uploads for maximum privacy.",
+        description: "Free browser-based PDF tools. Core tools process files locally for privacy.",
         potentialAction: {
           "@type": "SearchAction",
           target: `${SITE_URL}/tools?q={search_term_string}`,
@@ -154,7 +154,7 @@ const STATIC_META: Record<string, RouteMeta> = {
   "/privacy": {
     title: "Privacy Policy — SilentPDF",
     description:
-      "How SilentPDF handles your files: browser-based processing, no storage, no logging, TLS in transit, auto-deletion.",
+      "How SilentPDF handles files: browser-based core processing, server-assisted conversions, retention, and security controls.",
   },
   "/terms": {
     title: "Terms of Service — SilentPDF",
@@ -162,7 +162,7 @@ const STATIC_META: Record<string, RouteMeta> = {
   },
   "/about": {
     title: "About SilentPDF — Private, Browser-Based PDF Tools",
-    description: "Who builds SilentPDF and why every tool runs on your device instead of a server. No accounts, no uploads, no tracking.",
+    description: "Who builds SilentPDF and why its core PDF tools run on your device. No accounts required.",
   },
   "/contact": {
     title: "Contact SilentPDF — Support & Feedback",

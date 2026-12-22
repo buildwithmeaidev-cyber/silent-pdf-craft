@@ -240,7 +240,7 @@ const Home = () => {
             <div className="lg:col-span-7 grid sm:grid-cols-2 gap-4">
               {[
                 { i: ShieldCheck, t: "Browser-based core",  d: "Merge, split, compress, rotate and protect run locally using WASM." },
-                { i: ServerOff,   t: "Zero permanent storage", d: "Nothing is saved, indexed, or shared with third parties — ever." },
+                { i: ServerOff,   t: "No document database", d: "Core tools keep files on your device; temporary server-assisted processing follows our privacy policy." },
                 { i: Lock,        t: "TLS + ephemeral memory", d: "Server-assisted tools use TLS in transit and sealed RAM only." },
                 { i: Trash2,      t: "Auto-delete in minutes",  d: "Anything we touch is shredded within minutes, automatically." },
               ].map((c) => (

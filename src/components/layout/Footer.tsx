@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { FileText, Github, Twitter, Linkedin, ShieldCheck } from "lucide-react";
+import { FileText, ShieldCheck } from "lucide-react";
 
 const cols = [
   {
@@ -59,22 +59,6 @@ export const Footer = () => {
             <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-border bg-background/60 px-3 py-1.5 text-xs text-muted-foreground">
               <ShieldCheck className="size-3.5 text-primary" />
               Files processed in your browser
-            </div>
-            <div className="mt-6 flex items-center gap-3">
-              {[
-                { Icon: Twitter, label: "silentPDF on Twitter", href: "#" },
-                { Icon: Github, label: "silentPDF on GitHub", href: "#" },
-                { Icon: Linkedin, label: "silentPDF on LinkedIn", href: "#" },
-              ].map(({ Icon, label, href }) => (
-                <a
-                  key={label}
-                  href={href}
-                  aria-label={label}
-                  className="grid place-items-center size-9 rounded-full border border-border bg-background/60 text-muted-foreground hover:text-foreground hover:border-primary/40 transition-colors"
-                >
-                  <Icon className="size-4" />
-                </a>
-              ))}
             </div>
           </div>
 
